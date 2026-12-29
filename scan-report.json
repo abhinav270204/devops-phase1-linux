@@ -1,0 +1,9 @@
+{
+  "image": "careeros-api:1.0.0",
+  "findings": [
+    {"id": "CVE-2026-1001", "pkg": "openssl", "severity": "CRITICAL", "fixed": "3.0.15"},
+    {"id": "CVE-2026-1002", "pkg": "curl",    "severity": "LOW",      "fixed": "8.5.1"},
+    {"id": "CVE-2026-1003", "pkg": "express", "severity": "HIGH",     "fixed": "4.21.0"},
+    {"id": "CVE-2026-1004", "pkg": "lodash",  "severity": "MEDIUM",   "fixed": "4.17.22"}
+  ]
+}

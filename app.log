@@ -1,0 +1,5 @@
+2026-12-27 10:01:02 INFO user=abhinav path=/api/login status=200 latency=42ms
+2026-12-27 10:01:05 INFO user=priya path=/api/jobs status=200 latency=88ms
+2026-12-27 10:01:10 ERROR user=rohan path=/api/pay status=500 latency=1205ms msg="DB connection timeout"
+2026-12-27 10:01:12 WARN user=abhinav path=/api/jobs status=429 latency=12ms msg="Rate limit hit"
+2026-12-27 10:01:18 ERROR user=meera path=/api/pay status=502 latency=3001ms msg="Upstram unavailable"
